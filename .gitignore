@@ -1,0 +1,40 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Mac files
+.DS_Store
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
+
+# Build folders
+dist/
+build/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Notebook exported files
+*.html
+
+# System files
+Thumbs.db
